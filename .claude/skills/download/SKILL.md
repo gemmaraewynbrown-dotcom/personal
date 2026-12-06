@@ -53,7 +53,7 @@ Attach any repository the session lacks with `add_repo` (owner `gemmaraewynbrown
 - Task: `todo.md` (Now, Soon, Someday).
 - Idea: `ideas.md`, with two or three questions to think through.
 - Note, Reflection: `notes.md` under today's date.
-- **Personal actions: email them.** Gemma agreed (06/12/2026) that personal items needing action go to her personal Gmail (gemmaraewynbrown@gmail.com) without asking first. Send one plain-text email per download, subject "Personal actions from your download DD/MM/YYYY", one line each with any date. [GAP: "followed up by Muse": how Muse picks these up is not yet confirmed.] Timed personal reminders and invites still wait for her yes.
+- **Personal actions: email them.** Gemma agreed (06/12/2026) that personal items needing action go to her personal Gmail (gemmaraewynbrown@gmail.com) without asking first. Muse, her AI assistant app, reads her personal Gmail and puts what needs action in her daily brief, so write the email for Muse to pick up: subject "Action needed: personal tasks from your download DD/MM/YYYY"; plain text; one action per line, starting with a verb, with "Due DD/MM/YYYY" where there is a date (otherwise "No date"), and soonest first. No reflections or ideas in this email: actions only. Timed personal reminders and invites still wait for her yes.
 - `downloads-log.md`: one line per download: date, item count per domain, page link. Titles only for work and PHEPAN items, no detail.
 
 ## Reminders and schedule

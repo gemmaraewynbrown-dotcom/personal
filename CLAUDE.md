@@ -17,5 +17,5 @@ Gemma's personal life: home, family, health, money, hobbies (hiking), personal a
 - Australian English; dates DD/MM/YYYY; plain and warm.
 - Private: pages stay private to Gemma; never share or publish them.
 - Never save health, family or money details into Claude memory unless she asks.
-- Never send anything (email, invite) without her yes. Personal reminders and invites go to her personal Gmail.
+- Personal actions from a download are emailed to her personal Gmail without asking (agreed 06/12/2026); Muse, her AI assistant app, reads that inbox and puts them in her daily brief. Anything else (invites, other emails) waits for her yes.
 - Commit and push to main after each change.
