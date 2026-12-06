@@ -30,22 +30,22 @@ Attach any repository the session lacks with `add_repo` (owner `gemmaraewynbrown
    - **Done:** something she finished (work: an achievement).
    - **Reflection:** a feeling or worry. Personal only; keep it private and brief.
 3. **Ask once if unsure.** If an item's domain, date or meaning is unclear, collect all such questions into one short list at the end of the page. Never guess a date or a person.
-4. **File** (below). Reminders and schedule items are prepared, not sent: list them on the page and ask "Send these N invites to yourself?" Send only after she says yes.
+4. **File** (below). Apart from the personal actions email, reminders and schedule items are prepared, not sent: list them on the page and ask "Send these N invites to yourself?" Send only after she says yes.
 5. **Drafts:** if she asked for one, draft it in its domain using that repository's rules (work: voice.md and the critic; PHEPAN: its CLAUDE.md and phepan-critic). Big drafts become their own follow-up; say so.
 6. **Show her one page** (below), commit and push each repository you changed to main, and give her the page link.
 
 ## Where things go
 
 **Work** (`firstrepository`)
-- Task, Idea, Note: append to `inbox/download-items.md` under today's date (DD/MM/YYYY), one line each: type, item, milestone if obvious (M1 to M11) or [milestone: check]. The Monday weekly team reads this file, then marks lines as picked up.
-- Done: `reporting/achievements-log.md`, following `.claude/agents/achievements-logger.md` rules.
+- Everything for the Monday 1:1 brief goes to `inbox/download-items.md` under today's date (DD/MM/YYYY), one line each, starting with a tag: **Outstanding** (a task still to do), **Done** (finished), **Discuss with Anna** (for the 1:1), or **Idea** / **Note**. Then the item and the milestone if obvious (M1 to M11) or [milestone: check]. The Monday weekly team carries these into the brief: Outstanding tasks, Done last week, For discussion.
+- Done items also go to `reporting/achievements-log.md`, following `.claude/agents/achievements-logger.md` rules.
 - Idea about the Innovation Hub or capability program: also add to `innovation-hub/strategy.md` ideas if it fits.
 - A change to this week's priorities: update `reporting/dashboard/priorities.csv` and the dashboard (see `reporting/dashboard/README.md`).
 - Reminders and meetings for work go to Gemma.brown3@health.nsw.gov.au.
 
 **PHEPAN** (`PHEPAN`)
-- Dated items: `chair-calendar.md`.
-- Task, Idea, Note: append to `inbox.md` under today's date.
+- Append to `inbox.md` under today's date, tagged **Action**, **Chase up** (who, what for, since when) or **Idea** / **Note**, with the workplan link (see the file's header). These feed the monthly PHEPAN brief (`briefs/README.md`).
+- Dated items also go to `chair-calendar.md`.
 - Speaker ideas: `meetings/speakers.md`. Member comings and goings: `members/` (no contact details).
 - Reminders and meetings for PHEPAN go to her personal Gmail (gemmaraewynbrown@gmail.com).
 
@@ -53,7 +53,7 @@ Attach any repository the session lacks with `add_repo` (owner `gemmaraewynbrown
 - Task: `todo.md` (Now, Soon, Someday).
 - Idea: `ideas.md`, with two or three questions to think through.
 - Note, Reflection: `notes.md` under today's date.
-- Reminders and meetings for personal go to her personal Gmail.
+- **Personal actions: email them.** Gemma agreed (06/12/2026) that personal items needing action go to her personal Gmail (gemmaraewynbrown@gmail.com) without asking first. Send one plain-text email per download, subject "Personal actions from your download DD/MM/YYYY", one line each with any date. [GAP: "followed up by Muse": how Muse picks these up is not yet confirmed.] Timed personal reminders and invites still wait for her yes.
 - `downloads-log.md`: one line per download: date, item count per domain, page link. Titles only for work and PHEPAN items, no detail.
 
 ## Reminders and schedule
@@ -71,6 +71,6 @@ Keep personal reflections to one line. Never publish or share the page.
 ## Never
 
 - Mix domains, or copy one domain's details into another's files.
-- Send anything without her yes; invent dates, names or facts.
+- Send anything without her yes, except the personal actions email to her own Gmail; invent dates, names or facts.
 - Keep the raw download anywhere: only the sorted items are saved.
 - Save health, family or money details into Claude memory unless she asks.
