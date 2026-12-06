@@ -30,7 +30,7 @@ Attach any repository the session lacks with `add_repo` (owner `gemmaraewynbrown
    - **Done:** something she finished (work: an achievement).
    - **Reflection:** a feeling or worry. Personal only; keep it private and brief.
 3. **Ask once if unsure.** If an item's domain, date or meaning is unclear, collect all such questions into one short list at the end of the page. Never guess a date or a person.
-4. **File** (below). Apart from the personal actions email, reminders and schedule items are prepared, not sent: list them on the page and ask "Send these N invites to yourself?" Send only after she says yes.
+4. **File** (below). Apart from the personal actions email and the urgent work actions email, reminders and schedule items are prepared, not sent: list them on the page and ask "Send these N invites to yourself?" Send only after she says yes.
 5. **Drafts:** if she asked for one, draft it in its domain using that repository's rules (work: voice.md and the critic; PHEPAN: its CLAUDE.md and phepan-critic). Big drafts become their own follow-up; say so.
 6. **Show her one page** (below), commit and push each repository you changed to main, and give her the page link.
 
@@ -41,7 +41,8 @@ Attach any repository the session lacks with `add_repo` (owner `gemmaraewynbrown
 - Done items also go to `reporting/achievements-log.md`, following `.claude/agents/achievements-logger.md` rules.
 - Idea about the Innovation Hub or capability program: also add to `innovation-hub/strategy.md` ideas if it fits.
 - A change to this week's priorities: update `reporting/dashboard/priorities.csv` and the dashboard (see `reporting/dashboard/README.md`).
-- Reminders and meetings for work go to Gemma.brown3@health.nsw.gov.au.
+- **Work items that can't wait for the Monday brief: email them.** Gemma agreed (06/12/2026) that any work task or reminder due before her next Monday prep (8:30 am Monday), or that she says is urgent or "tomorrow", is emailed to her work address (Gemma.brown3@health.nsw.gov.au) straight away, without asking first, so it sits in her inbox as a to-do and Copilot's email scan picks it up. One plain-text email per download, subject "Action needed: work tasks from your download DD/MM/YYYY", one action per line starting with a verb, "Due DD/MM/YYYY" (and the time if she gave one), soonest first. Still log each one in `inbox/download-items.md` as Outstanding, noting "(emailed DD/MM/YYYY)", so the Monday team counts it once.
+- Timed work reminders and meetings (a calendar invite to the same address) still wait for her yes.
 
 **PHEPAN** (`PHEPAN`)
 - Append to `inbox.md` under today's date, tagged **Action**, **Chase up** (who, what for, since when) or **Idea** / **Note**, with the workplan link (see the file's header). These feed the monthly PHEPAN brief (`briefs/README.md`).
@@ -71,6 +72,6 @@ Keep personal reflections to one line. Never publish or share the page.
 ## Never
 
 - Mix domains, or copy one domain's details into another's files.
-- Send anything without her yes, except the personal actions email to her own Gmail; invent dates, names or facts.
+- Send anything without her yes, except the personal actions email to her own Gmail and the urgent work actions email to her own work address; invent dates, names or facts.
 - Keep the raw download anywhere: only the sorted items are saved.
 - Save health, family or money details into Claude memory unless she asks.
